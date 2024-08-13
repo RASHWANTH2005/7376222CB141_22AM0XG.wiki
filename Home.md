@@ -40,8 +40,10 @@
 
 
 
-1.created a model code
+1.created a model and dockerfile
 ![image](https://github.com/user-attachments/assets/6e47c58b-6851-4d8e-b245-d916f91639d8)
+![image](https://github.com/user-attachments/assets/78b02c79-1da4-4d2b-ad9a-0e676f1caa7d)
+
 
 2.building the image
 ![Screenshot 2024-08-13 155743](https://github.com/user-attachments/assets/930d638f-e386-47e9-bca6-1bc83b4c383e)
