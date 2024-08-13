@@ -3,15 +3,16 @@
 ![Screenshot 2024-08-12 145014](https://github.com/user-attachments/assets/b04249eb-9c66-42ae-b427-4c8651c51f0b)
 3. Installed the vs code and also installed python inside vs code.
 ![Screenshot 2024-08-13 095819](https://github.com/user-attachments/assets/a2e795bc-ef88-443b-b812-635d6ca69ebd)
-
-
-
 4. Installed flask and wrote simple flask application
-![image](https://github.com/user-attachments/assets/09922e40-76c9-4770-a1a9-90b3c30d318d)
-5. Executed the command docker info and docker system info. Both command perform similar steps.
-![image](https://github.com/user-attachments/assets/dc025053-2e14-4f29-9c12-e722410c6b22)
-![image](https://github.com/user-attachments/assets/51760dcc-864a-4412-8b05-675d109ccb39)
-6. Executed the command dockor --help
+![Screenshot 2024-08-13 101318](https://github.com/user-attachments/assets/673159ed-339a-4bd9-9278-3e88dfe36496)
+5. Executed the Docker Commands
+
+
+
+6. Docker search eninx
+![image](https://github.com/user-attachments/assets/38378170-4026-453e-9a73-84a2ae46a56f)
+
+
 ### DOCKER REGISTRY COMMAND:
 ![image](https://github.com/user-attachments/assets/2d42eb0b-3248-4041-89df-7bb4108f49fa)
 7. Executed login and logout command namely docker login and docker logout.
