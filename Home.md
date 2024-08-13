@@ -32,7 +32,7 @@
 ![Screenshot 2024-08-12 150653](https://github.com/user-attachments/assets/3bf8ed57-f41c-4862-93ea-3b804e889d00)
 ![Screenshot 2024-08-12 150753](https://github.com/user-attachments/assets/a9b623a6-8e33-4929-8b48-63a26d622528)
 
-2.crete a flask app
+2.create a flask app
 ![Screenshot 2024-08-12 153602](https://github.com/user-attachments/assets/3516790a-4f7f-46bf-9d51-4dd1d1926a3c)
 ![Screenshot 2024-08-12 153555](https://github.com/user-attachments/assets/bae86a0e-92d5-49b3-b8c6-1bbcd8d857ad)
 
