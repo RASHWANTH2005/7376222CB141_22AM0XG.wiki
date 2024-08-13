@@ -28,6 +28,10 @@
 
 7.docker logout
 
+1.docker pull nginx
+![Screenshot 2024-08-13 151742](https://github.com/user-attachments/assets/8cf7f3b2-4954-4018-94e5-a839470846ed)
+
+
 
 
 
