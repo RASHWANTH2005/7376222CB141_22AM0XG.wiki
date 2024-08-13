@@ -6,15 +6,11 @@
 4. Installed flask and wrote simple flask application
 ![Screenshot 2024-08-13 101318](https://github.com/user-attachments/assets/673159ed-339a-4bd9-9278-3e88dfe36496)
 5. Executed the Docker Commands
-
-
-
 6. Docker search eninx
-![image](https://github.com/user-attachments/assets/38378170-4026-453e-9a73-84a2ae46a56f)
+![Screenshot 2024-08-13 101318](https://github.com/user-attachments/assets/155e4185-04ad-45cf-9e35-b4feed8ac475)
 
 
-### DOCKER REGISTRY COMMAND:
-![image](https://github.com/user-attachments/assets/2d42eb0b-3248-4041-89df-7bb4108f49fa)
+
 7. Executed login and logout command namely docker login and docker logout.
 ![image](https://github.com/user-attachments/assets/78d115ce-508f-41db-81aa-1d3104538ae1)
 8. Executed docker search nginx
